@@ -13,53 +13,54 @@ public class ClientHandler implements Runnable {
 
     @Override
     public void run() {
-
-        try (
+        try {
             BufferedReader in = new BufferedReader(
-                new InputStreamReader(socket.getInputStream()));
+                    new InputStreamReader(socket.getInputStream()));
 
             PrintWriter out = new PrintWriter(
-                socket.getOutputStream(), true)
-        ) {
+                    socket.getOutputStream(), true);
 
             String command;
 
             while ((command = in.readLine()) != null) {
 
-                System.out.println(" Commande reçue : " + command);
+                //  LOG commande reçue
+                ServeurGUI.logStatic("Commande reçue : " + command);
 
-                try {
-                    // ProcessBuilder (meilleur que Runtime.exec)
-                    ProcessBuilder pb = new ProcessBuilder("cmd.exe", "/c", command);
-                    Process process = pb.start();
+                //  exécution de la commande
+                String result = executeCommand(command);
 
-                    BufferedReader stdout = new BufferedReader(
-                            new InputStreamReader(process.getInputStream()));
+                // envoyer résultat au client
+                out.println(result);
 
-                    BufferedReader stderr = new BufferedReader(
-                            new InputStreamReader(process.getErrorStream()));
-
-                    String line;
-
-                    // Résultat normal
-                    while ((line = stdout.readLine()) != null) {
-                        out.println(line);
-                    }
-
-                    // Erreurs
-                    while ((line = stderr.readLine()) != null) {
-                        out.println("ERREUR: " + line);
-                    }
-
-                } catch (Exception e) {
-                    out.println("ERREUR EXECUTION: " + e.getMessage());
-                }
-
-                out.println("END"); // signal de fin
+                //  LOG résultat
+                ServeurGUI.logStatic("Résultat :\n" + result);
             }
 
         } catch (IOException e) {
-            System.out.println("Client déconnecté : " + socket.getInetAddress());
+            ServeurGUI.logStatic("Client déconnecté : " + socket.getInetAddress());
         }
+    }
+
+    //  méthode pour exécuter commande système
+    private String executeCommand(String command) {
+        StringBuilder output = new StringBuilder();
+
+        try {
+            Process process = Runtime.getRuntime().exec(command);
+
+            BufferedReader reader = new BufferedReader(
+                    new InputStreamReader(process.getInputStream()));
+
+            String line;
+            while ((line = reader.readLine()) != null) {
+                output.append(line).append("\n");
+            }
+
+        } catch (Exception e) {
+            output.append("Erreur : ").append(e.getMessage());
+        }
+
+        return output.toString();
     }
 }
