@@ -13,48 +13,75 @@ public class ClientHandler implements Runnable {
 
     @Override
     public void run() {
-        try {
+
+        try (
             BufferedReader in = new BufferedReader(
                     new InputStreamReader(socket.getInputStream()));
 
             PrintWriter out = new PrintWriter(
-                    socket.getOutputStream(), true);
+                    socket.getOutputStream(), true)
+        ) {
+
+            // AUTHENTICATION
+            out.println("LOGIN:");
+            String login = in.readLine();
+
+            out.println("PASSWORD:");
+            String password = in.readLine();
+
+           if (!"admin".equals(login.trim()) || !"1234".equals(password.trim())) {
+                out.println("AUTH FAILED");
+                ServeurGUI.logStatic("Echec authentification : " + socket.getInetAddress());
+                return;
+            }
+
+            out.println("AUTH SUCCESS");
+            ServeurGUI.logStatic("Client authentifie : " + socket.getInetAddress());
 
             String command;
 
             while ((command = in.readLine()) != null) {
 
-                //  LOG commande reçue
-                ServeurGUI.logStatic("Commande reçue : " + command);
+                if (command.trim().isEmpty()) continue;
 
-                //  exécution de la commande
+                ServeurGUI.logStatic("Commande recue : " + command);
+
                 String result = executeCommand(command);
 
-                // envoyer résultat au client
                 out.println(result);
+                out.println("");
 
-                //  LOG résultat
-                ServeurGUI.logStatic("Résultat :\n" + result);
+                ServeurGUI.logStatic("Resultat :\n" + result);
             }
 
         } catch (IOException e) {
-            ServeurGUI.logStatic("Client déconnecté : " + socket.getInetAddress());
+            ServeurGUI.logStatic("Client deconnecte : " + socket.getInetAddress());
         }
     }
 
-    //  méthode pour exécuter commande système
+    // EXECUTE WINDOWS COMMAND
     private String executeCommand(String command) {
         StringBuilder output = new StringBuilder();
 
         try {
-            Process process = Runtime.getRuntime().exec(command);
+            Process process = Runtime.getRuntime().exec(
+                    new String[]{"cmd.exe", "/c", command}
+            );
 
             BufferedReader reader = new BufferedReader(
                     new InputStreamReader(process.getInputStream()));
 
+            BufferedReader errorReader = new BufferedReader(
+                    new InputStreamReader(process.getErrorStream()));
+
             String line;
+
             while ((line = reader.readLine()) != null) {
                 output.append(line).append("\n");
+            }
+
+            while ((line = errorReader.readLine()) != null) {
+                output.append("ERREUR: ").append(line).append("\n");
             }
 
         } catch (Exception e) {
