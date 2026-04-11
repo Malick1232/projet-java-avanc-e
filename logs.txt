@@ -734,3 +734,83 @@ Client connectÃ© : /25.33.85.185
 Echec authentification : /25.33.85.185
 Client deconnecte : /25.33.85.185
 Serveur arrÃªtÃ©
+Serveur démarré sur le port 5000
+Serveur démarré sur le port 5000
+Client connecté : /25.33.85.185
+Client authentifie : /25.33.85.185
+Client deconnecte : /25.33.85.185
+Client connecté : /25.33.85.185
+Client deconnecte : /25.33.85.185
+Client connecté : /25.33.85.185
+Client authentifie : /25.33.85.185
+Commande recue : dir
+Resultat :
+ Le volume dans le lecteur C s'appelle Windows
+ Le num‚ro de s‚rie du volume est 800F-2BA7
+
+ R‚pertoire de C:\Users\maluc\OneDrive\Bureau\MASTERGL COUR\MASTERGL COUR semeste 1\java avance\projet java avancer
+
+29/03/2026  05:29    <DIR>          .
+28/03/2026  02:54    <DIR>          ..
+09/04/2026  01:57            40ÿ919 logs.txt
+29/03/2026  04:34    <DIR>          serveur
+               1 fichier(s)           40ÿ919 octets
+               3 R‚p(s)  21ÿ985ÿ914ÿ880 octets libres
+
+Commande recue : ipconfig
+Resultat :
+
+Configuration IP de Windows
+
+
+Carte Ethernet Hamachi :
+
+   Suffixe DNS propre … la connexion. . . : 
+   Adresse IPv6. . . . . . . . . . .ÿ. . .: 2620:9b::191f:eccb
+   Adresse IPv6 de liaison locale. . . . .: fe80::f82e:711b:2b63:eacf%53
+   Adresse IPv4. . . . . . . . . . . . . .: 25.31.236.203
+   Masque de sous-r‚seau. . . .ÿ. . . . . : 255.0.0.0
+   Passerelle par d‚faut. . . .ÿ. . . . . : 2620:9b::1900:1
+
+Carte Ethernet Ethernet 2 :
+
+   Suffixe DNS propre … la connexion. . . : 
+   Adresse IPv6 de liaison locale. . . . .: fe80::b265:6cb:fefa:b8ad%10
+   Adresse IPv4. . . . . . . . . . . . . .: 192.168.56.1
+   Masque de sous-r‚seau. . . .ÿ. . . . . : 255.255.255.0
+   Passerelle par d‚faut. . . .ÿ. . . . . : 
+
+Carte r‚seau sans fil Connexion au r‚seau local* 1ÿ:
+
+   Statut du m‚dia. . . . . . . . . . . . : M‚dia d‚connect‚
+   Suffixe DNS propre … la connexion. . . : 
+
+Carte r‚seau sans fil Connexion au r‚seau local* 2ÿ:
+
+   Statut du m‚dia. . . . . . . . . . . . : M‚dia d‚connect‚
+   Suffixe DNS propre … la connexion. . . : 
+
+Carte Ethernet ZeroTier One [f3797ba7a895faa9] :
+
+   Suffixe DNS propre … la connexion. . . : 
+   Adresse IPv6 de liaison locale. . . . .: fe80::bad2:6dbe:7052:b965%16
+   Adresse IPv4. . . . . . . . . . . . . .: 10.80.18.22
+   Masque de sous-r‚seau. . . .ÿ. . . . . : 255.255.255.0
+   Passerelle par d‚faut. . . .ÿ. . . . . : 25.255.255.254
+
+Carte r‚seau sans fil Wi-Fiÿ:
+
+   Suffixe DNS propre … la connexion. . . : home
+   Adresse IPv6. . . . . . . . . . .ÿ. . .: 2001:4278:12:8a2d:38e5:c4b5:7623:e081
+   Adresse IPv6 temporaire . . . . . . . .: 2001:4278:12:8a2d:811e:b91:ac7e:30b3
+   Adresse IPv6 de liaison locale. . . . .: fe80::aa65:b710:8bc8:d197%5
+   Adresse IPv4. . . . . . . . . . . . . .: 192.168.1.91
+   Masque de sous-r‚seau. . . .ÿ. . . . . : 255.255.255.0
+   Passerelle par d‚faut. . . .ÿ. . . . . : fe80::bebd:84ff:fe2e:3c3c%5
+	                               192.168.1.1
+
+Carte Ethernet Connexion r‚seau Bluetooth :
+
+   Statut du m‚dia. . . . . . . . . . . . : M‚dia d‚connect‚
+   Suffixe DNS propre … la connexion. . . : 
+
