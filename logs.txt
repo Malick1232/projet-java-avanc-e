@@ -1,0 +1,816 @@
+Serveur démarré sur le port 5000
+Serveur arrêté
+Serveur démarré sur le port 5000
+Serveur arrêté
+Serveur démarré sur le port 5000
+Serveur arrêté
+Serveur démarré sur le port 5000
+Client connecté : /25.33.85.185
+Commande reçue : dir
+Résultat :
+Erreur : Cannot run program "dir": CreateProcess error=2, Le fichier spécifié est introuvable
+Client déconnecté : /25.33.85.185
+Client connecté : /25.33.85.185
+Commande reçue : dir
+Résultat :
+Erreur : Cannot run program "dir": CreateProcess error=2, Le fichier spécifié est introuvable
+Client déconnecté : /25.33.85.185
+Client connecté : /25.33.85.185
+Commande reçue : dir
+Résultat :
+Erreur : Cannot run program "dir": CreateProcess error=2, Le fichier spécifié est introuvable
+Serveur dÃ©marrÃ© sur le port 5000
+Client connectÃ© : /25.33.85.185
+Commande reÃ§ue : dir
+RÃ©sultat :
+ Le volume dans le lecteur C s'appelle Windows
+ Le num‚ro de s‚rie du volume est 800F-2BA7
+
+ R‚pertoire de C:\Users\maluc\OneDrive\Bureau\MASTERGL COUR\MASTERGL COUR semeste 1\java avance\projet java avancer
+
+29/03/2026  05:29    <DIR>          .
+28/03/2026  02:54    <DIR>          ..
+30/03/2026  03:14               809 logs.txt
+29/03/2026  04:34    <DIR>          serveur
+               1 fichier(s)              809 octets
+               3 R‚p(s)  34ÿ942ÿ353ÿ408 octets libres
+
+Client dÃ©connectÃ© : /25.33.85.185
+Client connectÃ© : /25.33.85.185
+Commande reÃ§ue : dir
+RÃ©sultat :
+ Le volume dans le lecteur C s'appelle Windows
+ Le num‚ro de s‚rie du volume est 800F-2BA7
+
+ R‚pertoire de C:\Users\maluc\OneDrive\Bureau\MASTERGL COUR\MASTERGL COUR semeste 1\java avance\projet java avancer
+
+29/03/2026  05:29    <DIR>          .
+28/03/2026  02:54    <DIR>          ..
+30/03/2026  03:28             1ÿ394 logs.txt
+29/03/2026  04:34    <DIR>          serveur
+               1 fichier(s)            1ÿ394 octets
+               3 R‚p(s)  34ÿ831ÿ896ÿ576 octets libres
+
+Serveur démarré sur le port 5000
+Client connecté : /25.33.85.185
+Commande reçue : dir
+Résultat :
+ Le volume dans le lecteur C s'appelle Windows
+ Le num‚ro de s‚rie du volume est 800F-2BA7
+
+ R‚pertoire de C:\Users\maluc\OneDrive\Bureau\MASTERGL COUR\MASTERGL COUR semeste 1\java avance\projet java avancer
+
+29/03/2026  05:29    <DIR>          .
+28/03/2026  02:54    <DIR>          ..
+30/03/2026  13:43             1ÿ974 logs.txt
+29/03/2026  04:34    <DIR>          serveur
+               1 fichier(s)            1ÿ974 octets
+               3 R‚p(s)  35ÿ123ÿ863ÿ552 octets libres
+
+Commande reçue : ls
+Résultat :
+ERREUR: 'ls' n'est pas reconnu en tant que commande interne
+ERREUR: ou externe, un programme ex‚cutable ou un fichier de commandes.
+
+Commande reçue : dir
+Résultat :
+ Le volume dans le lecteur C s'appelle Windows
+ Le num‚ro de s‚rie du volume est 800F-2BA7
+
+ R‚pertoire de C:\Users\maluc\OneDrive\Bureau\MASTERGL COUR\MASTERGL COUR semeste 1\java avance\projet java avancer
+
+29/03/2026  05:29    <DIR>          .
+28/03/2026  02:54    <DIR>          ..
+30/03/2026  13:47             2ÿ652 logs.txt
+29/03/2026  04:34    <DIR>          serveur
+               1 fichier(s)            2ÿ652 octets
+               3 R‚p(s)  35ÿ089ÿ633ÿ280 octets libres
+
+Client déconnecté : /25.33.85.185
+Serveur arrêté
+Serveur démarré sur le port 5000
+Client connecté : /25.33.85.185
+Commande reçue : ls
+Résultat :
+ERREUR: 'ls' n'est pas reconnu en tant que commande interne
+ERREUR: ou externe, un programme ex‚cutable ou un fichier de commandes.
+
+Commande reçue : dir
+Résultat :
+ Le volume dans le lecteur C s'appelle Windows
+ Le num‚ro de s‚rie du volume est 800F-2BA7
+
+ R‚pertoire de C:\Users\maluc\OneDrive\Bureau\MASTERGL COUR\MASTERGL COUR semeste 1\java avance\projet java avancer
+
+29/03/2026  05:29    <DIR>          .
+28/03/2026  02:54    <DIR>          ..
+31/03/2026  10:57             3ÿ444 logs.txt
+29/03/2026  04:34    <DIR>          serveur
+               1 fichier(s)            3ÿ444 octets
+               3 R‚p(s)  34ÿ538ÿ971ÿ136 octets libres
+
+Commande reçue : ipconfig
+Résultat :
+
+Configuration IP de Windows
+
+
+Carte Ethernet Hamachi :
+
+   Suffixe DNS propre … la connexion. . . : 
+   Adresse IPv6. . . . . . . . . . .ÿ. . .: 2620:9b::191f:eccb
+   Adresse IPv6 de liaison locale. . . . .: fe80::f82e:711b:2b63:eacf%53
+   Adresse IPv4. . . . . . . . . . . . . .: 25.31.236.203
+   Masque de sous-r‚seau. . . .ÿ. . . . . : 255.0.0.0
+   Passerelle par d‚faut. . . .ÿ. . . . . : 2620:9b::1900:1
+
+Carte Ethernet Ethernet 2 :
+
+   Suffixe DNS propre … la connexion. . . : 
+   Adresse IPv6 de liaison locale. . . . .: fe80::b265:6cb:fefa:b8ad%10
+   Adresse IPv4. . . . . . . . . . . . . .: 192.168.56.1
+   Masque de sous-r‚seau. . . .ÿ. . . . . : 255.255.255.0
+   Passerelle par d‚faut. . . .ÿ. . . . . : 
+
+Carte r‚seau sans fil Connexion au r‚seau local* 1ÿ:
+
+   Statut du m‚dia. . . . . . . . . . . . : M‚dia d‚connect‚
+   Suffixe DNS propre … la connexion. . . : 
+
+Carte r‚seau sans fil Connexion au r‚seau local* 2ÿ:
+
+   Statut du m‚dia. . . . . . . . . . . . : M‚dia d‚connect‚
+   Suffixe DNS propre … la connexion. . . : 
+
+Carte Ethernet ZeroTier One [f3797ba7a895faa9] :
+
+   Suffixe DNS propre … la connexion. . . : 
+   Adresse IPv6 de liaison locale. . . . .: fe80::bad2:6dbe:7052:b965%16
+   Adresse IPv4. . . . . . . . . . . . . .: 10.80.18.22
+   Masque de sous-r‚seau. . . .ÿ. . . . . : 255.255.255.0
+   Passerelle par d‚faut. . . .ÿ. . . . . : 25.255.255.254
+
+Carte r‚seau sans fil Wi-Fiÿ:
+
+   Suffixe DNS propre … la connexion. . . : 
+   Adresse IPv6 de liaison locale. . . . .: fe80::aa65:b710:8bc8:d197%5
+   Adresse IPv4. . . . . . . . . . . . . .: 172.20.10.3
+   Masque de sous-r‚seau. . . .ÿ. . . . . : 255.255.255.240
+   Passerelle par d‚faut. . . .ÿ. . . . . : 172.20.10.1
+
+Carte Ethernet Connexion r‚seau Bluetooth :
+
+   Statut du m‚dia. . . . . . . . . . . . : M‚dia d‚connect‚
+   Suffixe DNS propre … la connexion. . . : 
+
+Client connecté : /25.33.85.185
+Commande reçue : cd ..
+Résultat :
+
+Commande reçue : dir
+Résultat :
+ Le volume dans le lecteur C s'appelle Windows
+ Le num‚ro de s‚rie du volume est 800F-2BA7
+
+ R‚pertoire de C:\Users\maluc\OneDrive\Bureau\MASTERGL COUR\MASTERGL COUR semeste 1\java avance\projet java avancer
+
+29/03/2026  05:29    <DIR>          .
+28/03/2026  02:54    <DIR>          ..
+31/03/2026  11:05             5ÿ917 logs.txt
+29/03/2026  04:34    <DIR>          serveur
+               1 fichier(s)            5ÿ917 octets
+               3 R‚p(s)  34ÿ511ÿ257ÿ600 octets libres
+
+Commande reçue : cd logs.txx
+Résultat :
+ERREUR: Le chemin d'accŠs sp‚cifi‚ est introuvable.
+
+Client déconnecté : /25.33.85.185
+Client déconnecté : /25.33.85.185
+Client connecté : /25.33.85.185
+Commande reçue : cd serveur && dir
+Résultat :
+ Le volume dans le lecteur C s'appelle Windows
+ Le num‚ro de s‚rie du volume est 800F-2BA7
+
+ R‚pertoire de C:\Users\maluc\OneDrive\Bureau\MASTERGL COUR\MASTERGL COUR semeste 1\java avance\projet java avancer\serveur
+
+29/03/2026  04:34    <DIR>          .
+29/03/2026  05:29    <DIR>          ..
+31/03/2026  10:23             2ÿ102 ClientHandler.class
+30/03/2026  03:05             2ÿ106 ClientHandler.java
+31/03/2026  10:23             1ÿ534 Serveur.class
+31/03/2026  10:29               793 Serveur.java
+31/03/2026  10:23             6ÿ763 ServeurGUI.class
+29/03/2026  05:29             5ÿ723 ServeurGUI.java
+               6 fichier(s)           19ÿ021 octets
+               2 R‚p(s)  34ÿ718ÿ560ÿ256 octets libres
+
+Commande reçue : whoami
+Résultat :
+malick_diallo\maluc
+
+Commande reçue : systeminfo
+Résultat :
+
+Nom d'h“te:                                 MALICK_DIALLO
+Nom du systŠme d'exploitation:              Microsoft Windows 11 Famille
+Version du systŠme d'exploitation:          10.0.26200 N/A build 26200
+Fabricant du systŠme d'exploitation:        Microsoft Corporation
+Configuration du systŠme d'exploitation:    Station de travail autonome
+Type de build du systŠme d'exploitation:    Multiprocessor Free
+Propri‚taire enregistr‚:                    maluckdiallo@gmail.com
+Organisation enregistr‚e:                   HP
+ID du produit:                              00356-07402-32044-AAOEM
+Date d'installation originale:              08/05/2025, 22:46:32
+Heure de d‚marrage du systŠme:              22/03/2026, 15:49:02
+Fabricant du systŠme:                       HP
+ModŠle du systŠme:                          HP Laptop 15s-fq5xxx
+Type du systŠme:                            x64-based PC
+Processeur(s):                              1 processeur(s) install‚(s).
+                                            [01]ÿ: Intel64 Family 6 Model 154 Stepping 4 GenuineIntel ~1300 MHz
+Version du BIOS:                            AMI F.19, 03/07/2023
+R‚pertoire Windows:                         C:\WINDOWS
+R‚pertoire systŠme:                         C:\WINDOWS\system32
+P‚riph‚rique de d‚marrage:                  \Device\HarddiskVolume1
+ParamŠtres r‚gionaux systŠme:               fr;Fran‡ais (France)
+ParamŠtres r‚gionaux d'entr‚e:              fr;Fran‡ais (France)
+Fuseau horaire:                             (UTC+01:00) Bruxelles, Copenhague, Madrid, Paris
+M‚moire physique totale:                    16ÿ055 Mo
+M‚moire physique disponible:                3ÿ349 Mo
+M‚moire virtuelleÿ: taille maximale:        32ÿ111 Mo
+M‚moire virtuelleÿ: disponible:             14ÿ073 Mo
+M‚moire virtuelleÿ: en cours d'utilisation: 18ÿ038 Mo
+Emplacement(s) de fichier d'‚change:        C:\pagefile.sys
+Domaine:                                    WORKGROUP
+Serveur d'ouverture de session:             \\MALICK_DIALLO
+Correctif(s) logiciel(s):                   6 Corrections install‚es.
+                                            [01]: KB5066128
+                                            [02]: KB5050575
+                                            [03]: KB5054156
+                                            [04]: KB5059093
+                                            [05]: KB5079473
+                                            [06]: KB5083532
+Carte(s) r‚seau:                            5 carte(s) r‚seau install‚e(s).
+                                            [01]: Realtek RTL8821CE 802.11ac PCIe Adapter
+                                                  Nom de la connexionÿ: Wi-Fi
+                                                  DHCP activ‚ÿ:         Oui
+                                                  Serveur DHCPÿ:        172.20.10.1
+                                                  Adresse(s) IP
+                                                  [01]: 172.20.10.3
+                                                  [02]: fe80::aa65:b710:8bc8:d197
+                                            [02]: VirtualBox Host-Only Ethernet Adapter
+                                                  Nom de la connexionÿ: Ethernet 2
+                                                  DHCP activ‚ÿ:         Non
+                                                  Adresse(s) IP
+                                                  [01]: 192.168.56.1
+                                                  [02]: fe80::b265:6cb:fefa:b8ad
+                                            [03]: Bluetooth Device (Personal Area Network)
+                                                  Nom de la connexionÿ: Connexion r‚seau Bluetooth
+                                                  ?tatÿ:                M‚dia d‚connect‚
+                                            [04]: ZeroTier Virtual Port
+                                                  Nom de la connexionÿ: ZeroTier One [f3797ba7a895faa9]
+                                                  DHCP activ‚ÿ:         Non
+                                                  Adresse(s) IP
+                                                  [01]: 10.80.18.22
+                                                  [02]: fe80::bad2:6dbe:7052:b965
+                                            [05]: LogMeIn Hamachi Virtual Ethernet Adapter
+                                                  Nom de la connexionÿ: Hamachi
+                                                  DHCP activ‚ÿ:         Oui
+                                                  Serveur DHCPÿ:        25.0.0.1
+                                                  Adresse(s) IP
+                                                  [01]: 25.31.236.203
+                                                  [02]: fe80::f82e:711b:2b63:eacf
+                                                  [03]: 2620:9b::191f:eccb
+S‚curit‚ bas‚e sur la virtualisation:       ?tatÿ: En cours d'ex‚cution
+                                            Propri‚t‚s de s‚curit‚ requisesÿ:
+                                                  Prise en charge de la virtualisation de base
+                                            Propri‚t‚s de s‚curit‚ disponiblesÿ:
+                                                  Prise en charge de la virtualisation de base
+                                                  D‚marrage s‚curis‚
+                                                  Protection DMA
+                                                  Code UEFI en lecture seule
+                                                  SMM Security Mitigations 1.0
+                                                  Contr“le d'ex‚cution bas‚ sur le mode
+                                                  Virtualisation APIC
+                                            Services Configured:
+                                                  Int‚grit‚ du code appliqu‚e par l'hyperviseur
+                                            Services Running:
+                                                  Int‚grit‚ du code appliqu‚e par l'hyperviseur
+                                            App Control for Business policy: Appliqu‚
+                                            App Control for Business user mode policy: D‚sactiv‚
+                                            Fonctionnalit‚s de s‚curit‚ activ‚esÿ:
+Configuration requise pour Hyper-V:         Un hyperviseur a ‚t‚ d‚tect‚. Les fonctionnalit‚s n‚cessaires … Hyper-V ne seront pas affich‚es.
+
+Commande reçue : tasklist
+Résultat :
+
+Nom de l'image                 PID Nom de la sessio Num‚ro de s Utilisation 
+========================= ======== ================ =========== ============
+System Idle Process              0 Services                   0         8 Ko
+System                           4 Services                   0       128 Ko
+Secure System                  188 Services                   0    64ÿ364 Ko
+Registry                       232 Services                   0    60ÿ168 Ko
+smss.exe                       748 Services                   0       640 Ko
+csrss.exe                      852 Services                   0     3ÿ092 Ko
+wininit.exe                   1108 Services                   0     4ÿ028 Ko
+services.exe                  1252 Services                   0     9ÿ076 Ko
+LsaIso.exe                    1264 Services                   0     1ÿ880 Ko
+lsass.exe                     1280 Services                   0    23ÿ676 Ko
+svchost.exe                   1428 Services                   0    42ÿ304 Ko
+WUDFHost.exe                  1448 Services                   0     3ÿ460 Ko
+fontdrvhost.exe               1488 Services                   0       776 Ko
+svchost.exe                   1596 Services                   0    18ÿ808 Ko
+svchost.exe                   1640 Services                   0     9ÿ252 Ko
+WUDFHost.exe                  1684 Services                   0     3ÿ512 Ko
+svchost.exe                   1900 Services                   0     4ÿ612 Ko
+svchost.exe                   1920 Services                   0     1ÿ508 Ko
+svchost.exe                   1936 Services                   0     8ÿ004 Ko
+svchost.exe                   1952 Services                   0     3ÿ348 Ko
+svchost.exe                   2000 Services                   0     6ÿ560 Ko
+svchost.exe                   2020 Services                   0    10ÿ260 Ko
+svchost.exe                   1100 Services                   0     2ÿ656 Ko
+svchost.exe                   2120 Services                   0     6ÿ496 Ko
+svchost.exe                   2168 Services                   0     6ÿ092 Ko
+svchost.exe                   2176 Services                   0     7ÿ452 Ko
+svchost.exe                   2232 Services                   0    11ÿ236 Ko
+svchost.exe                   2300 Services                   0     5ÿ240 Ko
+IntelCpHDCPSvc.exe            2356 Services                   0     1ÿ872 Ko
+svchost.exe                   2388 Services                   0     6ÿ152 Ko
+svchost.exe                   2436 Services                   0     7ÿ108 Ko
+svchost.exe                   2484 Services                   0     1ÿ968 Ko
+svchost.exe                   2532 Services                   0    20ÿ968 Ko
+svchost.exe                   2740 Services                   0     5ÿ160 Ko
+svchost.exe                   2756 Services                   0    12ÿ916 Ko
+ELAN_MOC_Service.exe          2836 Services                   0     3ÿ492 Ko
+svchost.exe                   3052 Services                   0     4ÿ396 Ko
+svchost.exe                   3064 Services                   0     8ÿ440 Ko
+svchost.exe                   3244 Services                   0     4ÿ432 Ko
+svchost.exe                   3260 Services                   0     5ÿ588 Ko
+WUDFHost.exe                  3372 Services                   0    10ÿ708 Ko
+svchost.exe                   3440 Services                   0    16ÿ272 Ko
+svchost.exe                   3472 Services                   0     1ÿ920 Ko
+svchost.exe                   3480 Services                   0     9ÿ084 Ko
+svchost.exe                   3488 Services                   0     5ÿ572 Ko
+WUDFHost.exe                  3592 Services                   0     6ÿ776 Ko
+Memory Compression            3608 Services                   0   794ÿ348 Ko
+svchost.exe                   3680 Services                   0     6ÿ788 Ko
+TouchpointAnalyticsClient     3740 Services                   0    38ÿ024 Ko
+svchost.exe                   3764 Services                   0     4ÿ220 Ko
+svchost.exe                   3780 Services                   0     4ÿ908 Ko
+svchost.exe                   4036 Services                   0    15ÿ132 Ko
+svchost.exe                   4068 Services                   0    12ÿ256 Ko
+svchost.exe                   4128 Services                   0     4ÿ992 Ko
+svchost.exe                   4220 Services                   0    46ÿ896 Ko
+svchost.exe                   4488 Services                   0    20ÿ820 Ko
+svchost.exe                   4568 Services                   0     4ÿ468 Ko
+svchost.exe                   4696 Services                   0     5ÿ784 Ko
+svchost.exe                   4928 Services                   0     7ÿ420 Ko
+unsecapp.exe                  4984 Services                   0     3ÿ528 Ko
+svchost.exe                   4644 Services                   0    18ÿ032 Ko
+WmiPrvSE.exe                  4672 Services                   0    12ÿ868 Ko
+svchost.exe                   3028 Services                   0    10ÿ524 Ko
+svchost.exe                   5124 Services                   0     6ÿ392 Ko
+NgcIso.exe                    5216 Services                   0     3ÿ148 Ko
+svchost.exe                   5236 Services                   0     2ÿ016 Ko
+svchost.exe                   5308 Services                   0    16ÿ984 Ko
+spoolsv.exe                   5348 Services                   0     6ÿ832 Ko
+svchost.exe                   5440 Services                   0     3ÿ408 Ko
+svchost.exe                   5544 Services                   0    54ÿ296 Ko
+ETDService.exe                5552 Services                   0     4ÿ056 Ko
+svchost.exe                   5572 Services                   0    54ÿ556 Ko
+ipf_uf.exe                    5580 Services                   0     4ÿ584 Ko
+OneApp.IGCC.WinService.ex     5604 Services                   0     9ÿ680 Ko
+ipfsvc.exe                    5620 Services                   0     2ÿ216 Ko
+HPPrintScanDoctorService.     5636 Services                   0     2ÿ404 Ko
+IntelAudioService.exe         5644 Services                   0     6ÿ580 Ko
+svchost.exe                   5652 Services                   0     1ÿ496 Ko
+jhi_service.exe               5660 Services                   0     1ÿ392 Ko
+svchost.exe                   5680 Services                   0     8ÿ008 Ko
+RtkBtManServ.exe              5740 Services                   0     3ÿ616 Ko
+RtkAudUService64.exe          5760 Services                   0     7ÿ512 Ko
+SECOMN64.exe                  5772 Services                   0     9ÿ052 Ko
+svchost.exe                   5880 Services                   0     4ÿ632 Ko
+WMIRegistrationService.ex     6044 Services                   0     2ÿ312 Ko
+svchost.exe                   6052 Services                   0    16ÿ740 Ko
+omtsreco.exe                  6100 Services                   0     2ÿ752 Ko
+wslservice.exe                6124 Services                   0     9ÿ072 Ko
+svchost.exe                   5268 Services                   0     2ÿ132 Ko
+oracle.exe                    5464 Services                   0   589ÿ960 Ko
+zerotier-one_x64.exe          6164 Services                   0    10ÿ168 Ko
+svchost.exe                   6252 Services                   0     7ÿ856 Ko
+svchost.exe                   4548 Services                   0    18ÿ948 Ko
+svchost.exe                   8164 Services                   0     2ÿ248 Ko
+AggregatorHost.exe            8440 Services                   0     7ÿ360 Ko
+svchost.exe                   8036 Services                   0     7ÿ828 Ko
+svchost.exe                   4824 Services                   0    19ÿ556 Ko
+svchost.exe                   5732 Services                   0     5ÿ264 Ko
+svchost.exe                   8760 Services                   0     5ÿ036 Ko
+tnslsnr.exe                   8324 Services                   0     4ÿ604 Ko
+svchost.exe                   6616 Services                   0    28ÿ964 Ko
+svchost.exe                   8456 Services                   0     7ÿ296 Ko
+svchost.exe                   2512 Services                   0     9ÿ324 Ko
+svchost.exe                   7540 Services                   0    25ÿ300 Ko
+svchost.exe                   7552 Services                   0     9ÿ064 Ko
+SearchIndexer.exe             6716 Services                   0    34ÿ940 Ko
+svchost.exe                   7732 Services                   0    22ÿ168 Ko
+svchost.exe                   9392 Services                   0    10ÿ212 Ko
+svchost.exe                  10236 Services                   0    29ÿ372 Ko
+svchost.exe                  12900 Services                   0    18ÿ080 Ko
+SecurityHealthService.exe     3336 Services                   0    23ÿ612 Ko
+svchost.exe                   7420 Services                   0    17ÿ704 Ko
+svchost.exe                  13632 Services                   0     1ÿ552 Ko
+svchost.exe                  14256 Services                   0     7ÿ236 Ko
+svchost.exe                   4508 Services                   0     2ÿ880 Ko
+svchost.exe                  16548 Services                   0     5ÿ552 Ko
+dasHost.exe                  24620 Services                   0     3ÿ572 Ko
+svchost.exe                   5788 Services                   0     3ÿ220 Ko
+svchost.exe                  24720 Services                   0     5ÿ788 Ko
+svchost.exe                  20952 Services                   0     6ÿ644 Ko
+svchost.exe                  30580 Services                   0     1ÿ936 Ko
+svchost.exe                   3156 Services                   0     2ÿ252 Ko
+SysInfoCap.exe                4748 Services                   0    28ÿ844 Ko
+AppHelperCap.exe             18996 Services                   0    17ÿ604 Ko
+NetworkCap.exe               18380 Services                   0     6ÿ736 Ko
+DiagsCap.exe                  3688 Services                   0     6ÿ324 Ko
+MpDefenderCoreService.exe    26212 Services                   0    16ÿ812 Ko
+MsMpEng.exe                   1456 Services                   0   243ÿ880 Ko
+NisSrv.exe                   21424 Services                   0     5ÿ432 Ko
+LMIGuardianSvc.exe           17452 Services                   0     6ÿ116 Ko
+hamachi-2.exe                23684 Services                   0    15ÿ460 Ko
+svchost.exe                  26940 Services                   0     4ÿ860 Ko
+svchost.exe                  23156 Services                   0     3ÿ428 Ko
+svchost.exe                   3224 Services                   0     9ÿ360 Ko
+svchost.exe                  24712 Services                   0    34ÿ680 Ko
+csrss.exe                    32664 Console                   10     7ÿ784 Ko
+winlogon.exe                  7332 Console                   10    23ÿ700 Ko
+fontdrvhost.exe              26400 Console                   10     6ÿ180 Ko
+dwm.exe                      32912 Console                   10   107ÿ884 Ko
+svchost.exe                   5756 Services                   0    13ÿ964 Ko
+svchost.exe                  13512 Services                   0     7ÿ784 Ko
+ipf_helper.exe               31444 Console                   10    10ÿ152 Ko
+ETDCtrl.exe                  18776 Console                   10    18ÿ608 Ko
+SECOCL64.exe                 33640 Console                   10    14ÿ868 Ko
+conhost.exe                  16640 Console                   10     7ÿ304 Ko
+sihost.exe                   18472 Console                   10    53ÿ028 Ko
+svchost.exe                   8348 Console                   10    11ÿ976 Ko
+svchost.exe                  23988 Console                   10    40ÿ680 Ko
+svchost.exe                  28964 Console                   10     8ÿ144 Ko
+svchost.exe                  21012 Console                   10    43ÿ272 Ko
+taskhostw.exe                20144 Console                   10    21ÿ652 Ko
+explorer.exe                 25192 Console                   10   315ÿ000 Ko
+CrossDeviceResume.exe        16716 Console                   10    61ÿ452 Ko
+CrossDeviceService.exe       32620 Console                   10    93ÿ568 Ko
+svchost.exe                  30864 Console                   10    29ÿ880 Ko
+SearchHost.exe               14892 Console                   10   151ÿ560 Ko
+StartMenuExperienceHost.e      892 Console                   10   170ÿ436 Ko
+RtkAudUService64.exe          6532 Console                   10    18ÿ652 Ko
+WidgetBoard.exe              20352 Console                   10    37ÿ248 Ko
+RuntimeBroker.exe            10348 Console                   10    59ÿ860 Ko
+svchost.exe                  13492 Console                   10    44ÿ576 Ko
+WidgetService.exe            32564 Console                   10    35ÿ616 Ko
+msedgewebview2.exe            8304 Console                   10   125ÿ120 Ko
+msedgewebview2.exe           33420 Console                   10    10ÿ080 Ko
+msedgewebview2.exe           15564 Console                   10    77ÿ408 Ko
+msedgewebview2.exe           27324 Console                   10    43ÿ416 Ko
+msedgewebview2.exe           20332 Console                   10    22ÿ196 Ko
+msedgewebview2.exe           13416 Console                   10    98ÿ448 Ko
+RuntimeBroker.exe             3760 Console                   10    14ÿ580 Ko
+MicrosoftStartFeedProvide    31896 Console                   10    52ÿ352 Ko
+ctfmon.exe                   24968 Console                   10    36ÿ412 Ko
+SecurityHealthSystray.exe    26656 Console                   10    13ÿ764 Ko
+HPSystemEventUtilityBackg    26060 Console                   10    57ÿ996 Ko
+unsecapp.exe                 30600 Console                   10    11ÿ016 Ko
+HPMediaNetwork.exe           21652 Console                   10    58ÿ560 Ko
+ApplicationFrameHost.exe      7272 Console                   10    51ÿ504 Ko
+SystemSettings.exe           20240 Console                   10   138ÿ704 Ko
+svchost.exe                  15624 Console                   10    15ÿ484 Ko
+UserOOBEBroker.exe           33372 Console                   10    11ÿ556 Ko
+RtkAudUService64.exe         29060 Console                   10    20ÿ300 Ko
+svchost.exe                  31888 Console                   10    16ÿ092 Ko
+ShellExperienceHost.exe      23000 Console                   10    79ÿ648 Ko
+RuntimeBroker.exe            28080 Console                   10    25ÿ988 Ko
+OneDrive.exe                 23580 Console                   10   864ÿ936 Ko
+idea64.exe                   25992 Console                   10 1ÿ030ÿ664 Ko
+FileCoAuth.exe               27772 Console                   10    28ÿ248 Ko
+fsnotifier.exe                8564 Console                   10     3ÿ888 Ko
+conhost.exe                  16000 Console                   10     7ÿ296 Ko
+Copilot.exe                   7772 Console                   10   176ÿ568 Ko
+WhatsApp.Root.exe            32336 Console                   10   221ÿ500 Ko
+RuntimeBroker.exe             7956 Console                   10    13ÿ820 Ko
+msedgewebview2.exe           17048 Console                   10   137ÿ116 Ko
+msedgewebview2.exe           16360 Console                   10    10ÿ176 Ko
+msedgewebview2.exe           32384 Console                   10    31ÿ780 Ko
+msedgewebview2.exe           23316 Console                   10    96ÿ320 Ko
+msedgewebview2.exe            3504 Console                   10     9ÿ988 Ko
+hpwuschd2.exe                 3884 Console                   10     8ÿ508 Ko
+HPStatusAlerts.exe            3000 Console                   10    24ÿ688 Ko
+jusched.exe                  21700 Console                   10    17ÿ356 Ko
+hamachi-2-ui.exe             20408 Console                   10    18ÿ692 Ko
+Code.exe                      4352 Console                   10   120ÿ100 Ko
+Code.exe                     21192 Console                   10    29ÿ984 Ko
+Code.exe                     20696 Console                   10   118ÿ236 Ko
+Code.exe                      9244 Console                   10    50ÿ920 Ko
+Code.exe                     31220 Console                   10   266ÿ564 Ko
+Code.exe                       896 Console                   10   191ÿ416 Ko
+Code.exe                      9976 Console                   10   101ÿ476 Ko
+Code.exe                     17544 Console                   10    86ÿ568 Ko
+Code.exe                     32800 Console                   10   403ÿ716 Ko
+Code.exe                     13976 Console                   10   184ÿ976 Ko
+Code.exe                     29960 Console                   10    90ÿ248 Ko
+Code.exe                     17400 Console                   10    98ÿ168 Ko
+conhost.exe                   3368 Console                   10     8ÿ592 Ko
+cmd.exe                       9904 Console                   10     5ÿ024 Ko
+conhost.exe                   9276 Console                   10     8ÿ524 Ko
+cmd.exe                      25644 Console                   10     5ÿ008 Ko
+Code.exe                     16776 Console                   10    89ÿ132 Ko
+nbcode64.exe                  2920 Console                   10   394ÿ412 Ko
+Code.exe                     11196 Console                   10    88ÿ932 Ko
+DesktopExtension.exe         26120 Console                   10    59ÿ232 Ko
+Code.exe                      9420 Console                   10    89ÿ272 Ko
+HP.HPX.exe                   33032 Console                   10   145ÿ732 Ko
+conhost.exe                  23092 Console                   10     8ÿ560 Ko
+cmd.exe                      11624 Console                   10     5ÿ008 Ko
+Code.exe                     19148 Console                   10    89ÿ856 Ko
+Code.exe                     26200 Console                   10    90ÿ764 Ko
+Code.exe                     21632 Console                   10   108ÿ860 Ko
+Code.exe                      7352 Console                   10    92ÿ296 Ko
+Code.exe                     31032 Console                   10    94ÿ468 Ko
+Code.exe                     17388 Console                   10    96ÿ044 Ko
+java.exe                      7816 Console                   10    95ÿ048 Ko
+conhost.exe                  30708 Console                   10     7ÿ444 Ko
+java.exe                     27032 Console                   10    43ÿ020 Ko
+conhost.exe                  12624 Console                   10     7ÿ424 Ko
+java.exe                      4980 Console                   10   121ÿ320 Ko
+Code.exe                     16004 Console                   10    94ÿ672 Ko
+Code.exe                     21068 Console                   10    94ÿ688 Ko
+cmd.exe                      28088 Console                   10     5ÿ908 Ko
+conhost.exe                  16612 Console                   10    10ÿ100 Ko
+OpenConsole.exe              30764 Console                   10    14ÿ148 Ko
+WindowsTerminal.exe           8508 Console                   10    73ÿ732 Ko
+taskhostw.exe                14720 Console                   10    24ÿ500 Ko
+java.exe                     17680 Console                   10    65ÿ516 Ko
+msedgewebview2.exe           19100 Console                   10   382ÿ092 Ko
+msedgewebview2.exe           19056 Console                   10    23ÿ564 Ko
+AppActions.exe               14324 Console                   10    43ÿ868 Ko
+WmiPrvSE.exe                 30268 Services                   0    23ÿ972 Ko
+svchost.exe                  11600 Console                   10    18ÿ292 Ko
+RuntimeBroker.exe            11404 Console                   10    26ÿ288 Ko
+ShellHost.exe                18096 Console                   10    50ÿ316 Ko
+LockApp.exe                   6492 Console                   10   112ÿ232 Ko
+RuntimeBroker.exe             9680 Console                   10    39ÿ136 Ko
+chrome.exe                   27308 Console                   10   223ÿ756 Ko
+chrome.exe                   29952 Console                   10    10ÿ576 Ko
+chrome.exe                   18216 Console                   10   209ÿ624 Ko
+chrome.exe                    1484 Console                   10    57ÿ640 Ko
+chrome.exe                   32088 Console                   10    23ÿ820 Ko
+chrome.exe                   19416 Console                   10   661ÿ728 Ko
+svchost.exe                  28224 Services                   0    22ÿ920 Ko
+msedge.exe                   30732 Console                   10   166ÿ968 Ko
+msedge.exe                   23172 Console                   10    10ÿ752 Ko
+msedge.exe                   24252 Console                   10    79ÿ664 Ko
+msedge.exe                    9492 Console                   10    43ÿ060 Ko
+msedge.exe                   28580 Console                   10    20ÿ192 Ko
+msedge.exe                   33220 Console                   10    55ÿ520 Ko
+msedge.exe                   32988 Console                   10    36ÿ008 Ko
+svchost.exe                    432 Services                   0    14ÿ908 Ko
+smartscreen.exe              30700 Console                   10    13ÿ252 Ko
+svchost.exe                  15828 Services                   0    10ÿ388 Ko
+msiexec.exe                   8956 Services                   0    21ÿ796 Ko
+chrome.exe                   28272 Console                   10    30ÿ632 Ko
+HPSystemEventUtilityHost.    16076 Console                   10    39ÿ688 Ko
+WmiPrvSE.exe                 29484 Services                   0    12ÿ824 Ko
+WmiPrvSE.exe                 15588 Services                   0    13ÿ612 Ko
+TrustedInstaller.exe         30876 Services                   0    10ÿ484 Ko
+TiWorker.exe                 13768 Services                   0    18ÿ504 Ko
+cmd.exe                      22596 Console                   10     5ÿ360 Ko
+conhost.exe                  14756 Console                   10     7ÿ868 Ko
+tasklist.exe                 10384 Console                   10    12ÿ220 Ko
+
+Commande reçue : ping google.com
+Résultat :
+
+Envoi d'une requˆte 'ping' sur google.com [142.251.29.138] avec 32 octets de donn‚esÿ:
+R‚ponse de 142.251.29.138ÿ: octets=32 temps=503 ms TTL=104
+R‚ponse de 142.251.29.138ÿ: octets=32 temps=120 ms TTL=104
+R‚ponse de 142.251.29.138ÿ: octets=32 temps=249 ms TTL=104
+R‚ponse de 142.251.29.138ÿ: octets=32 temps=268 ms TTL=104
+
+Statistiques Ping pour 142.251.29.138:
+    Paquetsÿ: envoy‚s = 4, re‡us = 4, perdus = 0 (perte 0%),
+Dur‚e approximative des boucles en millisecondes :
+    Minimum = 120ms, Maximum = 503ms, Moyenne = 285ms
+
+Client déconnecté : /25.33.85.185
+Serveur démarré sur le port 5000
+Client connecté : /25.33.85.185
+Client deconnecte : /25.33.85.185
+Client connecté : /25.33.85.185
+Client deconnecte : /25.33.85.185
+Serveur arrêté
+Serveur démarré sur le port 5000
+Serveur arrêté
+Serveur démarré sur le port 5000
+Client connecté : /25.33.85.185
+Client deconnecte : /25.33.85.185
+Client connecté : /25.33.85.185
+Client deconnecte : /25.33.85.185
+Client connecté : /25.33.85.185
+Client deconnecte : /25.33.85.185
+Client connecté : /25.33.85.185
+Client authentifie : /25.33.85.185
+Client connecté : /25.33.85.185
+Client authentifie : /25.33.85.185
+Client connecté : /25.33.85.185
+Client authentifie : /25.33.85.185
+Client connecté : /25.33.85.185
+Client authentifie : /25.33.85.185
+Client connecté : /25.33.85.185
+Client authentifie : /25.33.85.185
+Serveur arrêté
+Serveur démarré sur le port 5000
+Serveur démarré sur le port 5000
+Serveur arrêté
+Serveur démarré sur le port 5000
+Client connecté : /25.33.85.185
+Client authentifie : /25.33.85.185
+Serveur démarré sur le port 5000
+Serveur arrêté
+Serveur démarré sur le port 5000
+Client connecté : /25.33.85.185
+Client authentifie : /25.33.85.185
+Client connecté : /25.33.85.185
+Client connecté : /25.33.85.185
+Client authentifie : /25.33.85.185
+Client deconnecte : /25.33.85.185
+Serveur arrêté
+Serveur dÃ©marrÃ© sur le port 5000
+Client connectÃ© : /25.33.85.185
+Client authentifie : /25.33.85.185
+Client connectÃ© : /25.33.85.185
+Client authentifie : /25.33.85.185
+Client connectÃ© : /25.33.85.185
+Client authentifie : /25.33.85.185
+Serveur arrÃªtÃ©
+Serveur dÃ©marrÃ© sur le port 5000
+Serveur arrÃªtÃ©
+Serveur dÃ©marrÃ© sur le port 5000
+Client connectÃ© : /25.33.85.185
+Client authentifie : /25.33.85.185
+Commande recue : dir
+Resultat :
+ Le volume dans le lecteur C s'appelle Windows
+ Le num‚ro de s‚rie du volume est 800F-2BA7
+
+ R‚pertoire de C:\Users\maluc\OneDrive\Bureau\MASTERGL COUR\MASTERGL COUR semeste 1\java avance\projet java avancer
+
+29/03/2026  05:29    <DIR>          .
+28/03/2026  02:54    <DIR>          ..
+07/04/2026  11:35            37ÿ921 logs.txt
+29/03/2026  04:34    <DIR>          serveur
+               1 fichier(s)           37ÿ921 octets
+               3 R‚p(s)  26ÿ595ÿ344ÿ384 octets libres
+
+Commande recue : ipconfig
+Resultat :
+
+Configuration IP de Windows
+
+
+Carte Ethernet Hamachi :
+
+   Suffixe DNS propre … la connexion. . . : 
+   Adresse IPv6. . . . . . . . . . .ÿ. . .: 2620:9b::191f:eccb
+   Adresse IPv6 de liaison locale. . . . .: fe80::f82e:711b:2b63:eacf%53
+   Adresse IPv4. . . . . . . . . . . . . .: 25.31.236.203
+   Masque de sous-r‚seau. . . .ÿ. . . . . : 255.0.0.0
+   Passerelle par d‚faut. . . .ÿ. . . . . : 2620:9b::1900:1
+
+Carte Ethernet Ethernet 2 :
+
+   Suffixe DNS propre … la connexion. . . : 
+   Adresse IPv6 de liaison locale. . . . .: fe80::b265:6cb:fefa:b8ad%10
+   Adresse IPv4. . . . . . . . . . . . . .: 192.168.56.1
+   Masque de sous-r‚seau. . . .ÿ. . . . . : 255.255.255.0
+   Passerelle par d‚faut. . . .ÿ. . . . . : 
+
+Carte r‚seau sans fil Connexion au r‚seau local* 1ÿ:
+
+   Statut du m‚dia. . . . . . . . . . . . : M‚dia d‚connect‚
+   Suffixe DNS propre … la connexion. . . : 
+
+Carte r‚seau sans fil Connexion au r‚seau local* 2ÿ:
+
+   Statut du m‚dia. . . . . . . . . . . . : M‚dia d‚connect‚
+   Suffixe DNS propre … la connexion. . . : 
+
+Carte Ethernet ZeroTier One [f3797ba7a895faa9] :
+
+   Suffixe DNS propre … la connexion. . . : 
+   Adresse IPv6 de liaison locale. . . . .: fe80::bad2:6dbe:7052:b965%16
+   Adresse IPv4. . . . . . . . . . . . . .: 10.80.18.22
+   Masque de sous-r‚seau. . . .ÿ. . . . . : 255.255.255.0
+   Passerelle par d‚faut. . . .ÿ. . . . . : 25.255.255.254
+
+Carte r‚seau sans fil Wi-Fiÿ:
+
+   Suffixe DNS propre … la connexion. . . : 
+   Adresse IPv6 de liaison locale. . . . .: fe80::aa65:b710:8bc8:d197%5
+   Adresse IPv4. . . . . . . . . . . . . .: 172.20.10.3
+   Masque de sous-r‚seau. . . .ÿ. . . . . : 255.255.255.240
+   Passerelle par d‚faut. . . .ÿ. . . . . : 172.20.10.1
+
+Carte Ethernet Connexion r‚seau Bluetooth :
+
+   Statut du m‚dia. . . . . . . . . . . . : M‚dia d‚connect‚
+   Suffixe DNS propre … la connexion. . . : 
+
+Client deconnecte : /25.33.85.185
+Client connectÃ© : /25.33.85.185
+Client connectÃ© : /25.33.85.185
+Client authentifie : /25.33.85.185
+Client deconnecte : /25.33.85.185
+Client connectÃ© : /25.33.85.185
+Echec authentification : /25.33.85.185
+Client deconnecte : /25.33.85.185
+Serveur arrÃªtÃ©
+Serveur démarré sur le port 5000
+Serveur démarré sur le port 5000
+Client connecté : /25.33.85.185
+Client authentifie : /25.33.85.185
+Client deconnecte : /25.33.85.185
+Client connecté : /25.33.85.185
+Client deconnecte : /25.33.85.185
+Client connecté : /25.33.85.185
+Client authentifie : /25.33.85.185
+Commande recue : dir
+Resultat :
+ Le volume dans le lecteur C s'appelle Windows
+ Le num‚ro de s‚rie du volume est 800F-2BA7
+
+ R‚pertoire de C:\Users\maluc\OneDrive\Bureau\MASTERGL COUR\MASTERGL COUR semeste 1\java avance\projet java avancer
+
+29/03/2026  05:29    <DIR>          .
+28/03/2026  02:54    <DIR>          ..
+09/04/2026  01:57            40ÿ919 logs.txt
+29/03/2026  04:34    <DIR>          serveur
+               1 fichier(s)           40ÿ919 octets
+               3 R‚p(s)  21ÿ985ÿ914ÿ880 octets libres
+
+Commande recue : ipconfig
+Resultat :
+
+Configuration IP de Windows
+
+
+Carte Ethernet Hamachi :
+
+   Suffixe DNS propre … la connexion. . . : 
+   Adresse IPv6. . . . . . . . . . .ÿ. . .: 2620:9b::191f:eccb
+   Adresse IPv6 de liaison locale. . . . .: fe80::f82e:711b:2b63:eacf%53
+   Adresse IPv4. . . . . . . . . . . . . .: 25.31.236.203
+   Masque de sous-r‚seau. . . .ÿ. . . . . : 255.0.0.0
+   Passerelle par d‚faut. . . .ÿ. . . . . : 2620:9b::1900:1
+
+Carte Ethernet Ethernet 2 :
+
+   Suffixe DNS propre … la connexion. . . : 
+   Adresse IPv6 de liaison locale. . . . .: fe80::b265:6cb:fefa:b8ad%10
+   Adresse IPv4. . . . . . . . . . . . . .: 192.168.56.1
+   Masque de sous-r‚seau. . . .ÿ. . . . . : 255.255.255.0
+   Passerelle par d‚faut. . . .ÿ. . . . . : 
+
+Carte r‚seau sans fil Connexion au r‚seau local* 1ÿ:
+
+   Statut du m‚dia. . . . . . . . . . . . : M‚dia d‚connect‚
+   Suffixe DNS propre … la connexion. . . : 
+
+Carte r‚seau sans fil Connexion au r‚seau local* 2ÿ:
+
+   Statut du m‚dia. . . . . . . . . . . . : M‚dia d‚connect‚
+   Suffixe DNS propre … la connexion. . . : 
+
+Carte Ethernet ZeroTier One [f3797ba7a895faa9] :
+
+   Suffixe DNS propre … la connexion. . . : 
+   Adresse IPv6 de liaison locale. . . . .: fe80::bad2:6dbe:7052:b965%16
+   Adresse IPv4. . . . . . . . . . . . . .: 10.80.18.22
+   Masque de sous-r‚seau. . . .ÿ. . . . . : 255.255.255.0
+   Passerelle par d‚faut. . . .ÿ. . . . . : 25.255.255.254
+
+Carte r‚seau sans fil Wi-Fiÿ:
+
+   Suffixe DNS propre … la connexion. . . : home
+   Adresse IPv6. . . . . . . . . . .ÿ. . .: 2001:4278:12:8a2d:38e5:c4b5:7623:e081
+   Adresse IPv6 temporaire . . . . . . . .: 2001:4278:12:8a2d:811e:b91:ac7e:30b3
+   Adresse IPv6 de liaison locale. . . . .: fe80::aa65:b710:8bc8:d197%5
+   Adresse IPv4. . . . . . . . . . . . . .: 192.168.1.91
+   Masque de sous-r‚seau. . . .ÿ. . . . . : 255.255.255.0
+   Passerelle par d‚faut. . . .ÿ. . . . . : fe80::bebd:84ff:fe2e:3c3c%5
+	                               192.168.1.1
+
+Carte Ethernet Connexion r‚seau Bluetooth :
+
+   Statut du m‚dia. . . . . . . . . . . . : M‚dia d‚connect‚
+   Suffixe DNS propre … la connexion. . . : 
+
